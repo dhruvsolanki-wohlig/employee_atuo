@@ -1,0 +1,1979 @@
+{
+  "timestamp": "2026-06-05T12:52:00.603Z",
+  "rawExtractionCount": 45,
+  "deduplicatedCount": 45,
+  "confidence": 20,
+  "analytics": {
+    "overview": {
+      "totalEmployees": 45,
+      "internal": 0,
+      "retainer": 0,
+      "project": 0,
+      "unallocated": 40,
+      "unknown": 45
+    },
+    "utilization": {
+      "utilizedCount": 0,
+      "totalCount": 45,
+      "utilizationPercent": 0,
+      "targetPercent": 85
+    },
+    "distribution": [
+      {
+        "label": "Internal",
+        "count": 0,
+        "percent": 0,
+        "color": "#2563EB"
+      },
+      {
+        "label": "Retainer",
+        "count": 0,
+        "percent": 0,
+        "color": "#16A34A"
+      },
+      {
+        "label": "Project",
+        "count": 0,
+        "percent": 0,
+        "color": "#D97706"
+      },
+      {
+        "label": "Unknown",
+        "count": 45,
+        "percent": 100,
+        "color": "#9CA3AF"
+      }
+    ],
+    "managerAllocation": [
+      {
+        "manager": "Chintan Shah",
+        "totalReports": 8,
+        "allocated": 0,
+        "unallocated": 8,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Jagruti Shah",
+        "totalReports": 7,
+        "allocated": 0,
+        "unallocated": 7,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Unassigned",
+        "totalReports": 7,
+        "allocated": 0,
+        "unallocated": 7,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Ankit Shrivastav",
+        "totalReports": 7,
+        "allocated": 0,
+        "unallocated": 7,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Bilal Saini",
+        "totalReports": 5,
+        "allocated": 0,
+        "unallocated": 5,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Samay Gada",
+        "totalReports": 3,
+        "allocated": 0,
+        "unallocated": 3,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Dhruv Gansinghani",
+        "totalReports": 2,
+        "allocated": 0,
+        "unallocated": 2,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Rajvee Gala",
+        "totalReports": 2,
+        "allocated": 0,
+        "unallocated": 2,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Mustafa Mohammed",
+        "totalReports": 1,
+        "allocated": 0,
+        "unallocated": 1,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Jainam Nisar",
+        "totalReports": 1,
+        "allocated": 0,
+        "unallocated": 1,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Reporting To",
+        "totalReports": 1,
+        "allocated": 0,
+        "unallocated": 1,
+        "utilizationPercent": 0
+      },
+      {
+        "manager": "Kailash Lakampelli ",
+        "totalReports": 1,
+        "allocated": 0,
+        "unallocated": 1,
+        "utilizationPercent": 0
+      }
+    ],
+    "projectAllocation": [],
+    "locationAnalysis": [
+      {
+        "location": "Office",
+        "headcount": 23,
+        "allocated": 0,
+        "unallocated": 23
+      },
+      {
+        "location": "Unknown",
+        "headcount": 12,
+        "allocated": 0,
+        "unallocated": 12
+      },
+      {
+        "location": "Delhi",
+        "headcount": 3,
+        "allocated": 0,
+        "unallocated": 3
+      },
+      {
+        "location": "Marol",
+        "headcount": 2,
+        "allocated": 0,
+        "unallocated": 2
+      },
+      {
+        "location": "Bangalore branch",
+        "headcount": 2,
+        "allocated": 0,
+        "unallocated": 2
+      },
+      {
+        "location": "Locations\n5",
+        "headcount": 1,
+        "allocated": 0,
+        "unallocated": 1
+      },
+      {
+        "location": "Current Work location",
+        "headcount": 1,
+        "allocated": 0,
+        "unallocated": 1
+      },
+      {
+        "location": "WFH",
+        "headcount": 1,
+        "allocated": 0,
+        "unallocated": 1
+      }
+    ],
+    "unallocatedAnalysis": [
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": "Locations\n5",
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": 4
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": null,
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Active Employee",
+        "role": "Current Role",
+        "location": "Current Work location",
+        "manager": "Reporting To",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Pratik Sawant",
+        "role": "Software Developer",
+        "location": "Office",
+        "manager": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Osama Patel",
+        "role": "Software Developer",
+        "location": "Marol",
+        "manager": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Swaraj Baswad",
+        "role": "Software Developer",
+        "location": "Marol",
+        "manager": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Samay Gada",
+        "role": "Tech Lead",
+        "location": "Bangalore branch",
+        "manager": "Chintan Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Bilal Sani",
+        "role": "Tech Lead",
+        "location": "Delhi",
+        "manager": "Chintan Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Ramesh Lodh",
+        "role": "DevOps",
+        "location": "WFH",
+        "manager": "Kailash Lakampelli ",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Jainam Nisar",
+        "role": "Software Developer",
+        "location": "Delhi",
+        "manager": "Bilal Saini",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Dhruv Gansinghani",
+        "role": "Gen AI Developer",
+        "location": "Office",
+        "manager": "Bilal Saini",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Naveed Shaikh",
+        "role": "Devops",
+        "location": "Delhi",
+        "manager": "Bilal Saini",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Jagruti Shah",
+        "role": "Product Manager",
+        "location": "Office",
+        "manager": "Chintan Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Mustafa Mohammed",
+        "role": "Software Developer",
+        "location": "Office",
+        "manager": "Samay Gada",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": "Office",
+        "manager": "Bilal Saini",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Arham Sangoi",
+        "role": "Gen AI Developer",
+        "location": "Office",
+        "manager": "Bilal Saini",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Hanishka Jain",
+        "role": "Video Editor",
+        "location": "Office",
+        "manager": "Chintan Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Agam Shah",
+        "role": "Gen AI Developer",
+        "location": "Office",
+        "manager": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Unknown",
+        "role": null,
+        "location": null,
+        "manager": "Samay Gada",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Siddesh Kale",
+        "role": "Software Developer",
+        "location": "Office",
+        "manager": "Dhruv Gansinghani",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Nishant Patil",
+        "role": "Software Developer",
+        "location": "Office",
+        "manager": "Dhruv Gansinghani",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Shubham Jain",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Shubham Satpute",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Chintan Limbad",
+        "role": "Data Engineer - Fresher",
+        "location": "Office",
+        "manager": "Rajvee Gala",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Praveen Kumar",
+        "role": "Gen AI - Fresher",
+        "location": "Bangalore branch",
+        "manager": "Samay Gada",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Aryan Gupta",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Dhruv Solanki",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Nishita Patel",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Dhruv Bharwada",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Chintan Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Harsh Mishra",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Chintan Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Akshay Ahuja",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Sakshi Patil",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Jigar Rambhiya",
+        "role": "Machine learning - Intern",
+        "location": "Office",
+        "manager": "Rajvee Gala",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Parth Gala",
+        "role": "Sr. Backend Developer",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      },
+      {
+        "name": "Krishank Daga",
+        "role": "Gen AI - Intern",
+        "location": "Office",
+        "manager": "Ankit Shrivastav",
+        "employeeType": "Unknown",
+        "daysSinceUnallocated": null
+      }
+    ],
+    "unknownProjects": [
+      {
+        "name": "Mustafa Mohammed",
+        "employeeType": "Unknown",
+        "manager": "Mustafa Mohammed",
+        "location": null,
+        "role": null,
+        "projectRaw": "Apollo Hospital "
+      },
+      {
+        "name": "Jainam Nisar",
+        "employeeType": "Unknown",
+        "manager": "Jainam Nisar",
+        "location": null,
+        "role": null,
+        "projectRaw": "Mahindra CFO"
+      },
+      {
+        "name": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": null,
+        "role": null,
+        "projectRaw": "Vaultify"
+      },
+      {
+        "name": "Chintan Shah",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": null,
+        "role": null,
+        "projectRaw": "Jindal Steel JARVIS"
+      },
+      {
+        "name": "Chintan Shah",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": null,
+        "role": null,
+        "projectRaw": "Pocket Studio"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": "Locations\n5",
+        "role": null,
+        "projectRaw": "Total Employees\n30"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": null,
+        "role": null,
+        "projectRaw": "Location"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": null,
+        "role": null,
+        "projectRaw": "Office"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": null,
+        "role": null,
+        "projectRaw": "Marol"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": null,
+        "role": null,
+        "projectRaw": "Delhi"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": null,
+        "role": null,
+        "projectRaw": "WFH"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": null,
+        "location": null,
+        "role": null,
+        "projectRaw": "Bangalore branch"
+      },
+      {
+        "name": "Active Employee",
+        "employeeType": "Unknown",
+        "manager": "Reporting To",
+        "location": "Current Work location",
+        "role": "Current Role",
+        "projectRaw": "Current Project"
+      },
+      {
+        "name": "Pratik Sawant",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": "Office",
+        "role": "Software Developer",
+        "projectRaw": "Vaulty"
+      },
+      {
+        "name": "Osama Patel",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": "Marol",
+        "role": "Software Developer",
+        "projectRaw": "JM Finance"
+      },
+      {
+        "name": "Swaraj Baswad",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": "Marol",
+        "role": "Software Developer",
+        "projectRaw": "JM Finance"
+      },
+      {
+        "name": "Samay Gada",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": "Bangalore branch",
+        "role": "Tech Lead",
+        "projectRaw": null
+      },
+      {
+        "name": "Bilal Sani",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": "Delhi",
+        "role": "Tech Lead",
+        "projectRaw": "Jindal Steel"
+      },
+      {
+        "name": "Ramesh Lodh",
+        "employeeType": "Unknown",
+        "manager": "Kailash Lakampelli ",
+        "location": "WFH",
+        "role": "DevOps",
+        "projectRaw": "TUI"
+      },
+      {
+        "name": "Jainam Nisar",
+        "employeeType": "Unknown",
+        "manager": "Bilal Saini",
+        "location": "Delhi",
+        "role": "Software Developer",
+        "projectRaw": "Jindal Steel"
+      },
+      {
+        "name": "Dhruv Gansinghani",
+        "employeeType": "Unknown",
+        "manager": "Bilal Saini",
+        "location": "Office",
+        "role": "Gen AI Developer",
+        "projectRaw": "Mahindra"
+      },
+      {
+        "name": "Naveed Shaikh",
+        "employeeType": "Unknown",
+        "manager": "Bilal Saini",
+        "location": "Delhi",
+        "role": "Devops",
+        "projectRaw": "Jindal Steel"
+      },
+      {
+        "name": "Jagruti Shah",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": "Office",
+        "role": "Product Manager",
+        "projectRaw": "Vaulty"
+      },
+      {
+        "name": "Mustafa Mohammed",
+        "employeeType": "Unknown",
+        "manager": "Samay Gada",
+        "location": "Office",
+        "role": "Software Developer",
+        "projectRaw": "Apollo Hispital"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": "Bilal Saini",
+        "location": "Office",
+        "role": null,
+        "projectRaw": "Jindal Steel"
+      },
+      {
+        "name": "Arham Sangoi",
+        "employeeType": "Unknown",
+        "manager": "Bilal Saini",
+        "location": "Office",
+        "role": "Gen AI Developer",
+        "projectRaw": "Mahindra"
+      },
+      {
+        "name": "Hanishka Jain",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": "Office",
+        "role": "Video Editor",
+        "projectRaw": "Pocket Studio"
+      },
+      {
+        "name": "Agam Shah",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": "Office",
+        "role": "Gen AI Developer",
+        "projectRaw": "Vaulty"
+      },
+      {
+        "name": "Unknown",
+        "employeeType": "Unknown",
+        "manager": "Samay Gada",
+        "location": null,
+        "role": null,
+        "projectRaw": "Apollo Hispital"
+      },
+      {
+        "name": "Siddesh Kale",
+        "employeeType": "Unknown",
+        "manager": "Dhruv Gansinghani",
+        "location": "Office",
+        "role": "Software Developer",
+        "projectRaw": "No Task"
+      },
+      {
+        "name": "Nishant Patil",
+        "employeeType": "Unknown",
+        "manager": "Dhruv Gansinghani",
+        "location": "Office",
+        "role": "Software Developer",
+        "projectRaw": "No Task"
+      },
+      {
+        "name": "Shubham Jain",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "Weekly automation task"
+      },
+      {
+        "name": "Shubham Satpute",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "Weekly automation task"
+      },
+      {
+        "name": "Chintan Limbad",
+        "employeeType": "Unknown",
+        "manager": "Rajvee Gala",
+        "location": "Office",
+        "role": "Data Engineer - Fresher",
+        "projectRaw": "No Task"
+      },
+      {
+        "name": "Praveen Kumar",
+        "employeeType": "Unknown",
+        "manager": "Samay Gada",
+        "location": "Bangalore branch",
+        "role": "Gen AI - Fresher",
+        "projectRaw": "No Task"
+      },
+      {
+        "name": "Aryan Gupta",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "GenAI Learning Task"
+      },
+      {
+        "name": "Dhruv Solanki",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "GenAI Learning Task"
+      },
+      {
+        "name": "Nishita Patel",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "GenAI Learning Task"
+      },
+      {
+        "name": "Dhruv Bharwada",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "E-Mail automation "
+      },
+      {
+        "name": "Harsh Mishra",
+        "employeeType": "Unknown",
+        "manager": "Chintan Shah",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "E-Mail automation "
+      },
+      {
+        "name": "Akshay Ahuja",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "Vaultify"
+      },
+      {
+        "name": "Sakshi Patil",
+        "employeeType": "Unknown",
+        "manager": "Jagruti Shah",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "Vaultify"
+      },
+      {
+        "name": "Jigar Rambhiya",
+        "employeeType": "Unknown",
+        "manager": "Rajvee Gala",
+        "location": "Office",
+        "role": "Machine learning - Intern",
+        "projectRaw": "No Task"
+      },
+      {
+        "name": "Parth Gala",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Sr. Backend Developer",
+        "projectRaw": "GenAI Learning Task"
+      },
+      {
+        "name": "Krishank Daga",
+        "employeeType": "Unknown",
+        "manager": "Ankit Shrivastav",
+        "location": "Office",
+        "role": "Gen AI - Intern",
+        "projectRaw": "GenAI Learning Task"
+      }
+    ]
+  },
+  "employees": [
+    {
+      "id": "1",
+      "name": "Mustafa Mohammed",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unknown",
+      "manager": "Mustafa Mohammed",
+      "project": "Apollo Hospital ",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": "5/31/2026",
+      "_raw": {
+        "Sr No.": "1",
+        "Project Name": "Apollo Hospital ",
+        "Client Name": "Apollo Hospital ",
+        "Owner Name": "Mustafa Mohammed",
+        "Owner Email": "mustafa.mohammed@wohlig.com",
+        "Project Team": "Mustafa Mohammed \nAgam Shah \nChintan Limbad",
+        "Start Date": "4/20/2026",
+        "End Date": "5/31/2026",
+        "Status": "In Progress(Testing pending from Client)"
+      },
+      "_sourceFile": "1780663590704-project_and_retainers_template.xlsx",
+      "_sourceSheet": "Project"
+    },
+    {
+      "id": "2",
+      "name": "Jainam Nisar",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unknown",
+      "manager": "Jainam Nisar",
+      "project": "Mahindra CFO",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": "9/25/2026",
+      "_raw": {
+        "Sr No.": "2",
+        "Project Name": "Mahindra CFO",
+        "Client Name": "Mahindra ",
+        "Owner Name": "Jainam Nisar",
+        "Owner Email": "jainam.nisar@wohlig.com",
+        "Project Team": "Dhruv Gansinghani\nArham Sangoi",
+        "Start Date": "5/26/2026",
+        "End Date": "9/25/2026",
+        "Status": "In Progress"
+      },
+      "_sourceFile": "1780663590704-project_and_retainers_template.xlsx",
+      "_sourceSheet": "Project"
+    },
+    {
+      "id": "1",
+      "name": "Jagruti Shah",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unknown",
+      "manager": "Jagruti Shah",
+      "project": "Vaultify",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": "02/09/2026",
+      "_raw": {
+        "Project Name": "Vaultify",
+        "Client Name": "VATSAL DESAI",
+        "Owner Name": "Jagruti Shah",
+        "Project Team": "Pratik Sawant\nSakshi Patil\nAkshay Ahuja",
+        "Project Start Date": "02/09/2026",
+        "Monthly Cost": null,
+        "Renewal Date": null,
+        "Status": "In Progress"
+      },
+      "_sourceFile": "1780663590704-project_and_retainers_template.xlsx",
+      "_sourceSheet": "Retainers"
+    },
+    {
+      "id": "2",
+      "name": "Chintan Shah",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unknown",
+      "manager": "Chintan Shah",
+      "project": "Jindal Steel JARVIS",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": "05/26/2026",
+      "_raw": {
+        "Project Name": "Jindal Steel JARVIS",
+        "Client Name": "Jindal Steel ",
+        "Owner Name": "Chintan Shah",
+        "Project Team": "Bilal Sani\nJainam Nisar\nNaveed Shaikh",
+        "Project Start Date": "05/26/2026",
+        "Monthly Cost": null,
+        "Renewal Date": null,
+        "Status": "In Progress"
+      },
+      "_sourceFile": "1780663590704-project_and_retainers_template.xlsx",
+      "_sourceSheet": "Retainers"
+    },
+    {
+      "id": "1",
+      "name": "Chintan Shah",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unknown",
+      "manager": "Chintan Shah",
+      "project": "Pocket Studio",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": "05/20/2026",
+      "_raw": {
+        "Project Name": "Pocket Studio",
+        "Client Name": "Wohlig",
+        "Owner Name": "Chintan Shah",
+        "Owner Email": "chintan@wohlig.com",
+        "Project Team": "Aiman Ansari \nWajid Jamadar",
+        "Start Date": "07/14/2025",
+        "End Date": "05/20/2026",
+        "Status": "Closed"
+      },
+      "_sourceFile": "1780663590704-project_and_retainers_template.xlsx",
+      "_sourceSheet": "Internal"
+    },
+    {
+      "id": "1",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "Total Employees\n30",
+      "location": "Locations\n5",
+      "department": null,
+      "role": null,
+      "reportingDate": "Updated\n01-June-2026",
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "Total Employees\n30",
+        "__EMPTY": null,
+        "__EMPTY_1": "Total Projects\n9",
+        "__EMPTY_2": null,
+        "__EMPTY_3": "Locations\n5",
+        "__EMPTY_4": null,
+        "__EMPTY_5": "Updated\n01-June-2026"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "2",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "Location",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "Location",
+        "__EMPTY": "Count",
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": null,
+        "__EMPTY_4": null,
+        "__EMPTY_5": null
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "3",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "Office",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "Office",
+        "__EMPTY": "21",
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": null,
+        "__EMPTY_4": null,
+        "__EMPTY_5": null
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "4",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "Marol",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "Marol",
+        "__EMPTY": "2",
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": null,
+        "__EMPTY_4": null,
+        "__EMPTY_5": null
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "5",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "Delhi",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "Delhi",
+        "__EMPTY": "3",
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": null,
+        "__EMPTY_4": null,
+        "__EMPTY_5": null
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "6",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "WFH",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "WFH",
+        "__EMPTY": "1",
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": null,
+        "__EMPTY_4": null,
+        "__EMPTY_5": null
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "7",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": null,
+      "project": "Bangalore branch",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG PROJECT DASHBOARD": "Bangalore branch",
+        "__EMPTY": "2",
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": null,
+        "__EMPTY_4": null,
+        "__EMPTY_5": null
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Dashboard"
+    },
+    {
+      "id": "No.",
+      "name": "Active Employee",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Reporting To",
+      "project": "Current Project",
+      "location": "Current Work location",
+      "department": null,
+      "role": "Current Role",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "No.",
+        "__EMPTY": "Active Employee",
+        "__EMPTY_1": "DOJ",
+        "__EMPTY_2": "Current Role",
+        "__EMPTY_3": "Current Project",
+        "__EMPTY_4": "Current Work location",
+        "__EMPTY_5": "Project Start",
+        "__EMPTY_6": "Project End",
+        "__EMPTY_7": "Reporting To"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "1",
+      "name": "Pratik Sawant",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Jagruti Shah",
+      "project": "Vaulty",
+      "location": "Office",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "1",
+        "__EMPTY": "Pratik Sawant",
+        "__EMPTY_1": "05-Sep-22",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "Vaulty",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "09-February-26",
+        "__EMPTY_6": "03-November-26",
+        "__EMPTY_7": "Jagruti Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "2",
+      "name": "Osama Patel",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Jagruti Shah",
+      "project": "JM Finance",
+      "location": "Marol",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "2",
+        "__EMPTY": "Osama Patel",
+        "__EMPTY_1": "26-Apr-23",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "JM Finance",
+        "__EMPTY_4": "Marol",
+        "__EMPTY_5": "18-February-26",
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Jagruti Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Swaraj Baswad",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Jagruti Shah",
+      "project": "JM Finance",
+      "location": "Marol",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "3",
+        "__EMPTY": "Swaraj Baswad",
+        "__EMPTY_1": "01-Jun-23",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "JM Finance",
+        "__EMPTY_4": "Marol",
+        "__EMPTY_5": "15-December-25",
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Jagruti Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "4",
+      "name": "Samay Gada",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Chintan Shah",
+      "project": null,
+      "location": "Bangalore branch",
+      "department": null,
+      "role": "Tech Lead",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "4",
+        "__EMPTY": "Samay Gada",
+        "__EMPTY_1": "01-Jul-23",
+        "__EMPTY_2": "Tech Lead",
+        "__EMPTY_3": null,
+        "__EMPTY_4": "Bangalore branch",
+        "__EMPTY_5": null,
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Chintan Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "5",
+      "name": "Bilal Sani",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Chintan Shah",
+      "project": "Jindal Steel",
+      "location": "Delhi",
+      "department": null,
+      "role": "Tech Lead",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "5",
+        "__EMPTY": "Bilal Sani",
+        "__EMPTY_1": "01-Jul-23",
+        "__EMPTY_2": "Tech Lead",
+        "__EMPTY_3": "Jindal Steel",
+        "__EMPTY_4": "Delhi",
+        "__EMPTY_5": "25-May-26",
+        "__EMPTY_6": "25-September-26",
+        "__EMPTY_7": "Chintan Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "6",
+      "name": "Ramesh Lodh",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Kailash Lakampelli ",
+      "project": "TUI",
+      "location": "WFH",
+      "department": null,
+      "role": "DevOps",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "6",
+        "__EMPTY": "Ramesh Lodh",
+        "__EMPTY_1": "17-Jan-24",
+        "__EMPTY_2": "DevOps",
+        "__EMPTY_3": "TUI",
+        "__EMPTY_4": "WFH",
+        "__EMPTY_5": "09-February-26",
+        "__EMPTY_6": "24-June-26",
+        "__EMPTY_7": "Kailash Lakampelli "
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "7",
+      "name": "Jainam Nisar",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Bilal Saini",
+      "project": "Jindal Steel",
+      "location": "Delhi",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "7",
+        "__EMPTY": "Jainam Nisar",
+        "__EMPTY_1": "01-Sep-24",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "Jindal Steel",
+        "__EMPTY_4": "Delhi",
+        "__EMPTY_5": "25-May-26",
+        "__EMPTY_6": "25-September-26",
+        "__EMPTY_7": "Bilal Saini"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "8",
+      "name": "Dhruv Gansinghani",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Bilal Saini",
+      "project": "Mahindra",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "8",
+        "__EMPTY": "Dhruv Gansinghani",
+        "__EMPTY_1": "01-Sep-24",
+        "__EMPTY_2": "Gen AI Developer",
+        "__EMPTY_3": "Mahindra",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "25-May-26",
+        "__EMPTY_6": "25-August-26",
+        "__EMPTY_7": "Bilal Saini"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "9",
+      "name": "Naveed Shaikh",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Bilal Saini",
+      "project": "Jindal Steel",
+      "location": "Delhi",
+      "department": null,
+      "role": "Devops",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "9",
+        "__EMPTY": "Naveed Shaikh",
+        "__EMPTY_1": "02-Sep-24",
+        "__EMPTY_2": "Devops",
+        "__EMPTY_3": "Jindal Steel",
+        "__EMPTY_4": "Delhi",
+        "__EMPTY_5": "25-May-26",
+        "__EMPTY_6": "25-September-26",
+        "__EMPTY_7": "Bilal Saini"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "10",
+      "name": "Jagruti Shah",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Chintan Shah",
+      "project": "Vaulty",
+      "location": "Office",
+      "department": null,
+      "role": "Product Manager",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "10",
+        "__EMPTY": "Jagruti Shah",
+        "__EMPTY_1": null,
+        "__EMPTY_2": "Product Manager",
+        "__EMPTY_3": "Vaulty",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "09-February-26",
+        "__EMPTY_6": "03-November-26",
+        "__EMPTY_7": "Chintan Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "11",
+      "name": "Mustafa Mohammed",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Samay Gada",
+      "project": "Apollo Hispital",
+      "location": "Office",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "11",
+        "__EMPTY": "Mustafa Mohammed",
+        "__EMPTY_1": "01-May-25",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "Apollo Hispital",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "20-April-26",
+        "__EMPTY_6": "02-June-26",
+        "__EMPTY_7": "Samay Gada"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "13",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Bilal Saini",
+      "project": "Jindal Steel",
+      "location": "Office",
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": null,
+        "__EMPTY": null,
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": "Jindal Steel",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "25-May-26",
+        "__EMPTY_6": "25-September-26",
+        "__EMPTY_7": "Bilal Saini"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "12",
+      "name": "Arham Sangoi",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Bilal Saini",
+      "project": "Mahindra",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "12",
+        "__EMPTY": "Arham Sangoi",
+        "__EMPTY_1": "01-May-25",
+        "__EMPTY_2": "Gen AI Developer",
+        "__EMPTY_3": "Mahindra",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "25-May-26",
+        "__EMPTY_6": "25-August-26",
+        "__EMPTY_7": "Bilal Saini"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "13",
+      "name": "Hanishka Jain",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Chintan Shah",
+      "project": "Pocket Studio",
+      "location": "Office",
+      "department": null,
+      "role": "Video Editor",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "13",
+        "__EMPTY": "Hanishka Jain",
+        "__EMPTY_1": "01-Nov-25",
+        "__EMPTY_2": "Video Editor",
+        "__EMPTY_3": "Pocket Studio",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "11-May-26",
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Chintan Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "14",
+      "name": "Agam Shah",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Jagruti Shah",
+      "project": "Vaulty",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "14",
+        "__EMPTY": "Agam Shah",
+        "__EMPTY_1": "13-Nov-25",
+        "__EMPTY_2": "Gen AI Developer",
+        "__EMPTY_3": "Vaulty",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "09-February-26",
+        "__EMPTY_6": "03-November-26",
+        "__EMPTY_7": "Jagruti Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "17",
+      "name": "Unknown",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Samay Gada",
+      "project": "Apollo Hispital",
+      "location": null,
+      "department": null,
+      "role": null,
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": null,
+        "__EMPTY": null,
+        "__EMPTY_1": null,
+        "__EMPTY_2": null,
+        "__EMPTY_3": "Apollo Hispital",
+        "__EMPTY_4": null,
+        "__EMPTY_5": "20-April-26",
+        "__EMPTY_6": "02-June-26",
+        "__EMPTY_7": "Samay Gada"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "15",
+      "name": "Siddesh Kale",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Dhruv Gansinghani",
+      "project": "No Task",
+      "location": "Office",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "15",
+        "__EMPTY": "Siddesh Kale",
+        "__EMPTY_1": "01-Feb-26",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "No Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": null,
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Dhruv Gansinghani"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "16",
+      "name": "Nishant Patil",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Dhruv Gansinghani",
+      "project": "No Task",
+      "location": "Office",
+      "department": null,
+      "role": "Software Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "16",
+        "__EMPTY": "Nishant Patil",
+        "__EMPTY_1": "01-Feb-26",
+        "__EMPTY_2": "Software Developer",
+        "__EMPTY_3": "No Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": null,
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Dhruv Gansinghani"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "17",
+      "name": "Shubham Jain",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "Weekly automation task",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "17",
+        "__EMPTY": "Shubham Jain",
+        "__EMPTY_1": "08-Apr-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "Weekly automation task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "18",
+      "name": "Shubham Satpute",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "Weekly automation task",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "18",
+        "__EMPTY": "Shubham Satpute",
+        "__EMPTY_1": "09-Apr-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "Weekly automation task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "19",
+      "name": "Chintan Limbad",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Rajvee Gala",
+      "project": "No Task",
+      "location": "Office",
+      "department": null,
+      "role": "Data Engineer - Fresher",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "19",
+        "__EMPTY": "Chintan Limbad",
+        "__EMPTY_1": "20-Apr-26",
+        "__EMPTY_2": "Data Engineer - Fresher",
+        "__EMPTY_3": "No Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": null,
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Rajvee Gala"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "20",
+      "name": "Praveen Kumar",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Samay Gada",
+      "project": "No Task",
+      "location": "Bangalore branch",
+      "department": null,
+      "role": "Gen AI - Fresher",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "20",
+        "__EMPTY": "Praveen Kumar",
+        "__EMPTY_1": "22-Apr-26",
+        "__EMPTY_2": "Gen AI - Fresher",
+        "__EMPTY_3": "No Task",
+        "__EMPTY_4": "Bangalore branch",
+        "__EMPTY_5": null,
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Samay Gada"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "21",
+      "name": "Aryan Gupta",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "GenAI Learning Task",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "21",
+        "__EMPTY": "Aryan Gupta",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "GenAI Learning Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "22",
+      "name": "Dhruv Solanki",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "GenAI Learning Task",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "22",
+        "__EMPTY": "Dhruv Solanki",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "GenAI Learning Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "23",
+      "name": "Nishita Patel",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "GenAI Learning Task",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "23",
+        "__EMPTY": "Nishita Patel",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "GenAI Learning Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "24",
+      "name": "Dhruv Bharwada",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Chintan Shah",
+      "project": "E-Mail automation ",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "24",
+        "__EMPTY": "Dhruv Bharwada",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "E-Mail automation ",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Chintan Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "25",
+      "name": "Harsh Mishra",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Chintan Shah",
+      "project": "E-Mail automation ",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "25",
+        "__EMPTY": "Harsh Mishra",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "E-Mail automation ",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Chintan Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "26",
+      "name": "Akshay Ahuja",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Jagruti Shah",
+      "project": "Vaultify",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "26",
+        "__EMPTY": "Akshay Ahuja",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "Vaultify",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "03-November-26",
+        "__EMPTY_7": "Jagruti Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "27",
+      "name": "Sakshi Patil",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Jagruti Shah",
+      "project": "Vaultify",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "27",
+        "__EMPTY": "Sakshi Patil",
+        "__EMPTY_1": "04-May-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "Vaultify",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "03-November-26",
+        "__EMPTY_7": "Jagruti Shah"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "28",
+      "name": "Jigar Rambhiya",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Rajvee Gala",
+      "project": "No Task",
+      "location": "Office",
+      "department": null,
+      "role": "Machine learning - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "28",
+        "__EMPTY": "Jigar Rambhiya",
+        "__EMPTY_1": "15-May-26",
+        "__EMPTY_2": "Machine learning - Intern",
+        "__EMPTY_3": "No Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": null,
+        "__EMPTY_6": null,
+        "__EMPTY_7": "Rajvee Gala"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "29",
+      "name": "Parth Gala",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "GenAI Learning Task",
+      "location": "Office",
+      "department": null,
+      "role": "Sr. Backend Developer",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "29",
+        "__EMPTY": "Parth Gala",
+        "__EMPTY_1": "01-June-26",
+        "__EMPTY_2": "Sr. Backend Developer",
+        "__EMPTY_3": "GenAI Learning Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    },
+    {
+      "id": "30",
+      "name": "Krishank Daga",
+      "employeeType": "Unknown",
+      "allocationStatus": "Unallocated",
+      "manager": "Ankit Shrivastav",
+      "project": "GenAI Learning Task",
+      "location": "Office",
+      "department": null,
+      "role": "Gen AI - Intern",
+      "reportingDate": null,
+      "_raw": {
+        "WOHLIG DEVELOPER PROJECT REPORT": "30",
+        "__EMPTY": "Krishank Daga",
+        "__EMPTY_1": "1-June-26",
+        "__EMPTY_2": "Gen AI - Intern",
+        "__EMPTY_3": "GenAI Learning Task",
+        "__EMPTY_4": "Office",
+        "__EMPTY_5": "01-June-26",
+        "__EMPTY_6": "16-June-26",
+        "__EMPTY_7": "Ankit Shrivastav"
+      },
+      "_sourceFile": "1780663590704-Wohlig_Active_Employee_Data.xlsx",
+      "_sourceSheet": "Active"
+    }
+  ]
+}
